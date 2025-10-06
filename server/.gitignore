@@ -1,0 +1,6 @@
+node_modules/
+dist/
+careguide.db
+.env
+npm-debug.log*
+yarn-error.log*
